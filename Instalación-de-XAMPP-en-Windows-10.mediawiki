@@ -1,1 +1,5 @@
-Este es un pequeño manual para la instalación de **XAMPP** en Windows 10
+Este es un pequeño manual para la instalación de **XAMPP** en Windows 10.
+
+**Introducción.**
+En el presente documento vamos a explicar cómo instalar XAMPP en el Sistema Operativo Windows 10.
+
