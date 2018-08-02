@@ -1,0 +1,1 @@
+Este es un pequeño manual para la instalación de **XAMPP** en Windows 10
